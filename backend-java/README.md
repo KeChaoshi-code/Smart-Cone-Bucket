@@ -2,6 +2,8 @@
 
 Java 21 / Spring Boot 4.2 模块化单体，直接实现业务。保留 Web、App、固件 HTTP / WebSocket / UDP 契约和 PostgreSQL / PostGIS 数据；原 Python 目录用于兼容基准、迁移来源与回退。
 
+首次从 GitHub 拉取、使用自己的 PostgreSQL 和普通 Java/Node 环境时，请按 [快速开始](../docs/QUICKSTART.md) 生成私有配置、迁移数据库及创建管理员。下述 `start.sh` 运维入口对应原生 Conda/systemd 部署。
+
 ## 构建、启动与运维
 
 在项目根目录执行：

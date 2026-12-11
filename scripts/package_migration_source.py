@@ -20,7 +20,7 @@ REQUIRED = {'.env.example', 'environment.backend.yml', 'environment.frontend.yml
             'frontend/src/assets/login-campus.png', 'deploy/risk-platform-db.service',
             'start.sh', 'stop.sh', 'scripts/manage_project.py',
             'scripts/dev_backend.sh', 'scripts/dev_frontend.sh',
-            'docs/README.md', 'docs/TESTING.md', 'tests/fixtures/business-chain.jpg',
+            'docs/README.md', 'docs/QUICKSTART.md', 'docs/TESTING.md', 'tests/fixtures/business-chain.jpg',
             'scripts/verify_live_business_chain.py',
             'scripts/setup_native_database.py', 'scripts/package_migration_source.py'}
 REQUIRED |= {'backend-java/pom.xml', 'backend-java/mvnw', 'backend-java/README.md',

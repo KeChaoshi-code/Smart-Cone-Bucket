@@ -11,7 +11,9 @@ git clone https://github.com/KeChaoshi-code/Smart-Cone-Bucket.git
 cd Smart-Cone-Bucket
 ```
 
-下文的 `/root/workspace/Risk_incident_platform` 是现有服务器的示例部署目录，新机器请替换为实际检出位置。仓库只提供 `.env.example` 配置模板；真实密钥、地图配置、数据库记录、备份和本机运行文件不随源码发布。首次安装从第10节开始。
+**首次拉取使用请先阅读 [快速开始](docs/QUICKSTART.md)**：准备运行环境和自己的空数据库，生成私有配置、构建并设置管理员，即可启动 Web 与 Java 后端；不依赖原服务器的 Conda/systemd。
+
+下文的 `/root/workspace/Risk_incident_platform` 是现有服务器的示例部署目录，新机器请替换为实际检出位置。仓库只提供 `.env.example` 配置模板；真实密钥、地图配置、数据库记录、备份和本机运行文件不随源码发布。需要原服务器相同的 Conda/systemd 部署时参考第10节。
 
 ## 操作路线
 
@@ -19,7 +21,7 @@ cd Smart-Cone-Bucket
 | --- | --- |
 | Java 后端开发、迁移或回退 | [Java 后端说明](backend-java/README.md) |
 | 在当前服务器继续开发或使用 | 第2节启动 → 第3节打开Web → 第4节账号 → 第6节设备/App接入 |
-| 在新机器首次安装 | 第1节确认环境 → 第10节初始化 → 回到第2节 |
+| 在新机器首次安装 | [从 GitHub 拉取后运行](docs/QUICKSTART.md)；原生 Conda/systemd 安装参考第10节 |
 | 联调设备与App | [单设备与App接入指南](README.md#6-设备与app接入8082)，或第6节接入 → 第7节业务闭环 → 第8节调试与验证 |
 | 开发三角架App | [三角架App开发接口说明](三角架APP开发接口说明.md)：双入口、用户绑定、状态、任务、回收、实时通知与固件配合 |
 | 修改代码、升级或备份 | 第9节日常维护 → 第11节备份与恢复演练 |

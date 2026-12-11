@@ -4,6 +4,7 @@
 
 | 文档 | 内容 |
 | --- | --- |
+| [首次拉取快速开始](QUICKSTART.md) | 新数据库、独立密钥、Java/Node 构建和普通开发环境启动，不依赖原服务器配置 |
 | [Java 后端](../backend-java/README.md) | 模块架构、Java 构建、版本化 SQL、运行配置、验证与回退 |
 | [平台介绍](../introduce.md) | 事件、任务、锥桶作业、告警、架构及能力边界 |
 | [App/设备业务联调](BUSINESS_INTEGRATION.md) | 8082、App 登录、真实位置代报、控制与记录、主从任务、多转弯及停车取消 |
