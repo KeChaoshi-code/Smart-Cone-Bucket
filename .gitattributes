@@ -1,0 +1,17 @@
+# Keep executable and application source consistent across platforms.
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.java text eol=lf
+*.ts text eol=lf
+*.mjs text eol=lf
+*.vue text eol=lf
+*.md text eol=lf whitespace=-blank-at-eol,cr-at-eol
+
+# Exported resources must retain their exact bytes, including migration SHA-256.
+backend-java/src/main/resources/db/migration/*.sql -text whitespace=-blank-at-eol,-blank-at-eof
+backend-java/src/main/resources/api-docs/* -text whitespace=-blank-at-eol,-blank-at-eof
+
+*.png binary
+*.jpg binary
+*.jpeg binary

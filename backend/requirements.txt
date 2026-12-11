@@ -1,0 +1,13 @@
+fastapi==0.136.3
+pydantic==2.13.2
+uvicorn==0.48.0
+SQLAlchemy>=2.0,<2.1
+alembic>=1.14,<2.0
+GeoAlchemy2>=0.18,<1.0
+psycopg[binary]>=3.2,<4.0
+PyJWT>=2.12,<3.0
+cryptography>=46,<47
+
+
+# Uvicorn WebSocket protocol and authenticated verification client
+websockets>=15.0.1,<16.0

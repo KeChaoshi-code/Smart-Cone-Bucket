@@ -1,0 +1,21 @@
+[Unit]
+Description=Risk platform native development PostgreSQL (Conda riskdb)
+After=network.target
+
+[Service]
+Type=simple
+User=riskdb
+Group=riskdb
+Environment=PATH=/opt/miniforge3/envs/riskdb/bin:/usr/bin:/bin
+ExecStart=/opt/miniforge3/envs/riskdb/bin/postgres -D /var/lib/risk-incident-platform/pgdata
+ExecReload=/bin/kill -HUP $MAINPID
+KillSignal=SIGINT
+TimeoutStopSec=60
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

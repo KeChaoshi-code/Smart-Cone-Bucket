@@ -1,0 +1,1161 @@
+{
+  "batch": "demo-nationwide-v1",
+  "purpose": "全国道路事件展示；事件情景均为虚构，不代表真实事故或施工",
+  "coordinate_system": "WGS84",
+  "road_attribution": "© OpenStreetMap contributors, Open Database License (ODbL)",
+  "license_url": "https://www.openstreetmap.org/copyright",
+  "query_documentation": "https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL",
+  "collected_at": "2026-10-22T04:53:40.543394+00:00",
+  "events": [
+    {
+      "province": "北京市",
+      "city": "北京",
+      "status": "active",
+      "osm_way_id": 23767934,
+      "osm_node_id": 733859375,
+      "road_node": [
+        116.4056225,
+        39.9228283
+      ],
+      "road_source": "https://www.openstreetmap.org/way/23767934",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-001",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】北京·车辆故障·东四西大街",
+        "description": "【演示数据，非真实事件】北京市北京，东四西大街。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/23767934、node/733859375。",
+        "longitude": 116.4056225,
+        "latitude": 39.9228283,
+        "road_name": "北京 · 东四西大街",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "北京市",
+      "city": "北京",
+      "status": "active",
+      "osm_way_id": 5169116,
+      "osm_node_id": 1634902627,
+      "road_node": [
+        116.382279,
+        39.8556126
+      ],
+      "road_source": "https://www.openstreetmap.org/way/5169116",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-002",
+        "event_type": "traffic_accident",
+        "title": "【演示】北京·交通事故·南三环",
+        "description": "【演示数据，非真实事件】北京市北京，南三环。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/5169116、node/1634902627。",
+        "longitude": 116.382279,
+        "latitude": 39.8556126,
+        "road_name": "北京 · 南三环",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "天津市",
+      "city": "天津",
+      "status": "active",
+      "osm_way_id": 34863436,
+      "osm_node_id": 408702675,
+      "road_node": [
+        117.2157854,
+        39.1194749
+      ],
+      "road_source": "https://www.openstreetmap.org/way/34863436",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-003",
+        "event_type": "road_maintenance",
+        "title": "【演示】天津·道路养护·大光明桥",
+        "description": "【演示数据，非真实事件】天津市天津，大光明桥。模拟道路路面养护与清扫作业，作业区域临时占道；展示养护事件分类。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/34863436、node/408702675。",
+        "longitude": 117.2157854,
+        "latitude": 39.1194749,
+        "road_name": "天津 · 大光明桥",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "河北省",
+      "city": "石家庄",
+      "status": "active",
+      "osm_way_id": 143009837,
+      "osm_node_id": 4618399808,
+      "road_node": [
+        114.5029789,
+        38.0536505
+      ],
+      "road_source": "https://www.openstreetmap.org/way/143009837",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-004",
+        "event_type": "facility_repair",
+        "title": "【演示】石家庄·设施抢修·和平东路辅路",
+        "description": "【演示数据，非真实事件】河北省石家庄，和平东路辅路。模拟道路附属设施检修，维护人员在路侧作业；展示抢修位置与风险提示。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/143009837、node/4618399808。",
+        "longitude": 114.5029789,
+        "latitude": 38.0536505,
+        "road_name": "石家庄 · 和平东路辅路",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "山西省",
+      "city": "太原",
+      "status": "active",
+      "osm_way_id": 177758449,
+      "osm_node_id": 1881727416,
+      "road_node": [
+        112.5678792,
+        37.862071
+      ],
+      "road_source": "https://www.openstreetmap.org/way/177758449",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-005",
+        "event_type": "temporary_construction",
+        "title": "【演示】太原·临时施工·五一路",
+        "description": "【演示数据，非真实事件】山西省太原，五一路。模拟道路临时施工，现场设置围挡和警示设施；展示施工事件处置流程。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/177758449、node/1881727416。",
+        "longitude": 112.5678792,
+        "latitude": 37.862071,
+        "road_name": "太原 · 五一路",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "内蒙古自治区",
+      "city": "呼和浩特",
+      "status": "active",
+      "osm_way_id": 371947968,
+      "osm_node_id": 1496230668,
+      "road_node": [
+        111.7295187,
+        40.8355734
+      ],
+      "road_source": "https://www.openstreetmap.org/way/371947968",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-006",
+        "event_type": "other",
+        "title": "【演示】呼和浩特·其他事件·新华东街",
+        "description": "【演示数据，非真实事件】内蒙古自治区呼和浩特，新华东街。模拟道路散落物清理，现场风险信息待复核；展示其他类别事件。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/371947968、node/1496230668。",
+        "longitude": 111.7295187,
+        "latitude": 40.8355734,
+        "road_name": "呼和浩特 · 新华东街",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "辽宁省",
+      "city": "沈阳",
+      "status": "active",
+      "osm_way_id": 53556768,
+      "osm_node_id": 1084096875,
+      "road_node": [
+        123.4255856,
+        41.7842164
+      ],
+      "road_source": "https://www.openstreetmap.org/way/53556768",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-007",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】沈阳·车辆故障·十三纬路",
+        "description": "【演示数据，非真实事件】辽宁省沈阳，十三纬路。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/53556768、node/1084096875。",
+        "longitude": 123.4255856,
+        "latitude": 41.7842164,
+        "road_name": "沈阳 · 十三纬路",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "辽宁省",
+      "city": "沈阳",
+      "status": "active",
+      "osm_way_id": 53655647,
+      "osm_node_id": 4231229959,
+      "road_node": [
+        123.4127646,
+        41.8425561
+      ],
+      "road_source": "https://www.openstreetmap.org/way/53655647",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-008",
+        "event_type": "traffic_accident",
+        "title": "【演示】沈阳·交通事故·黄河南大街",
+        "description": "【演示数据，非真实事件】辽宁省沈阳，黄河南大街。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/53655647、node/4231229959。",
+        "longitude": 123.4127646,
+        "latitude": 41.8425561,
+        "road_name": "沈阳 · 黄河南大街",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "吉林省",
+      "city": "长春",
+      "status": "active",
+      "osm_way_id": 59383879,
+      "osm_node_id": 3057261415,
+      "road_node": [
+        125.3116111,
+        43.8651457
+      ],
+      "road_source": "https://www.openstreetmap.org/way/59383879",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-009",
+        "event_type": "road_maintenance",
+        "title": "【演示】长春·道路养护·同志街",
+        "description": "【演示数据，非真实事件】吉林省长春，同志街。模拟道路路面养护与清扫作业，作业区域临时占道；展示养护事件分类。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/59383879、node/3057261415。",
+        "longitude": 125.3116111,
+        "latitude": 43.8651457,
+        "road_name": "长春 · 同志街",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "黑龙江省",
+      "city": "哈尔滨",
+      "status": "active",
+      "osm_way_id": 34663784,
+      "osm_node_id": 1171848367,
+      "road_node": [
+        126.6385074,
+        45.7338538
+      ],
+      "road_source": "https://www.openstreetmap.org/way/34663784",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-010",
+        "event_type": "facility_repair",
+        "title": "【演示】哈尔滨·设施抢修·文昌高架桥",
+        "description": "【演示数据，非真实事件】黑龙江省哈尔滨，文昌高架桥。模拟道路附属设施检修，维护人员在路侧作业；展示抢修位置与风险提示。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/34663784、node/1171848367。",
+        "longitude": 126.6385074,
+        "latitude": 45.7338538,
+        "road_name": "哈尔滨 · 文昌高架桥",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "上海市",
+      "city": "上海",
+      "status": "active",
+      "osm_way_id": 10629716,
+      "osm_node_id": 476552806,
+      "road_node": [
+        121.4864168,
+        31.2218508
+      ],
+      "road_source": "https://www.openstreetmap.org/way/10629716",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-011",
+        "event_type": "temporary_construction",
+        "title": "【演示】上海·临时施工·河南南路",
+        "description": "【演示数据，非真实事件】上海市上海，河南南路。模拟道路临时施工，现场设置围挡和警示设施；展示施工事件处置流程。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/10629716、node/476552806。",
+        "longitude": 121.4864168,
+        "latitude": 31.2218508,
+        "road_name": "上海 · 河南南路",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "上海市",
+      "city": "上海",
+      "status": "active",
+      "osm_way_id": 9201689,
+      "osm_node_id": 81321633,
+      "road_node": [
+        121.4191081,
+        31.2458936
+      ],
+      "road_source": "https://www.openstreetmap.org/way/9201689",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-012",
+        "event_type": "other",
+        "title": "【演示】上海·其他事件·内环高架路",
+        "description": "【演示数据，非真实事件】上海市上海，内环高架路。模拟道路散落物清理，现场风险信息待复核；展示其他类别事件。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/9201689、node/81321633。",
+        "longitude": 121.4191081,
+        "latitude": 31.2458936,
+        "road_name": "上海 · 内环高架路",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "江苏省",
+      "city": "南京",
+      "status": "active",
+      "osm_way_id": 61857817,
+      "osm_node_id": 4225742795,
+      "road_node": [
+        118.7830251,
+        32.0450231
+      ],
+      "road_source": "https://www.openstreetmap.org/way/61857817",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-013",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】南京·车辆故障·洪武北路",
+        "description": "【演示数据，非真实事件】江苏省南京，洪武北路。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/61857817、node/4225742795。",
+        "longitude": 118.7830251,
+        "latitude": 32.0450231,
+        "road_name": "南京 · 洪武北路",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "江苏省",
+      "city": "南京",
+      "status": "active",
+      "osm_way_id": 61864005,
+      "osm_node_id": 1533667307,
+      "road_node": [
+        118.8033442,
+        32.1052259
+      ],
+      "road_source": "https://www.openstreetmap.org/way/61864005",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-014",
+        "event_type": "traffic_accident",
+        "title": "【演示】南京·交通事故·迈皋桥广场",
+        "description": "【演示数据，非真实事件】江苏省南京，迈皋桥广场。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/61864005、node/1533667307。",
+        "longitude": 118.8033442,
+        "latitude": 32.1052259,
+        "road_name": "南京 · 迈皋桥广场",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "浙江省",
+      "city": "杭州",
+      "status": "active",
+      "osm_way_id": 4353191,
+      "osm_node_id": 9000083748,
+      "road_node": [
+        120.1527541,
+        30.2652226
+      ],
+      "road_source": "https://www.openstreetmap.org/way/4353191",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-015",
+        "event_type": "road_maintenance",
+        "title": "【演示】杭州·道路养护·环城西路",
+        "description": "【演示数据，非真实事件】浙江省杭州，环城西路。模拟道路路面养护与清扫作业，作业区域临时占道；展示养护事件分类。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/4353191、node/9000083748。",
+        "longitude": 120.1527541,
+        "latitude": 30.2652226,
+        "road_name": "杭州 · 环城西路",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "浙江省",
+      "city": "杭州",
+      "status": "active",
+      "osm_way_id": 4348186,
+      "osm_node_id": 26466659,
+      "road_node": [
+        120.1314733,
+        30.2018761
+      ],
+      "road_source": "https://www.openstreetmap.org/way/4348186",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-016",
+        "event_type": "facility_repair",
+        "title": "【演示】杭州·设施抢修·钱塘江大桥",
+        "description": "【演示数据，非真实事件】浙江省杭州，钱塘江大桥。模拟道路附属设施检修，维护人员在路侧作业；展示抢修位置与风险提示。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/4348186、node/26466659。",
+        "longitude": 120.1314733,
+        "latitude": 30.2018761,
+        "road_name": "杭州 · 钱塘江大桥",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "安徽省",
+      "city": "合肥",
+      "status": "active",
+      "osm_way_id": 115388951,
+      "osm_node_id": 1303901676,
+      "road_node": [
+        117.2642684,
+        31.8509114
+      ],
+      "road_source": "https://www.openstreetmap.org/way/115388951",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-017",
+        "event_type": "temporary_construction",
+        "title": "【演示】合肥·临时施工·南一环路",
+        "description": "【演示数据，非真实事件】安徽省合肥，南一环路。模拟道路临时施工，现场设置围挡和警示设施；展示施工事件处置流程。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/115388951、node/1303901676。",
+        "longitude": 117.2642684,
+        "latitude": 31.8509114,
+        "road_name": "合肥 · 南一环路",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "福建省",
+      "city": "福州",
+      "status": "active",
+      "osm_way_id": 134678674,
+      "osm_node_id": 11420694057,
+      "road_node": [
+        119.2902249,
+        26.0664794
+      ],
+      "road_source": "https://www.openstreetmap.org/way/134678674",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-018",
+        "event_type": "other",
+        "title": "【演示】福州·其他事件·白马中路",
+        "description": "【演示数据，非真实事件】福建省福州，白马中路。模拟道路散落物清理，现场风险信息待复核；展示其他类别事件。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/134678674、node/11420694057。",
+        "longitude": 119.2902249,
+        "latitude": 26.0664794,
+        "road_name": "福州 · 白马中路",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "江西省",
+      "city": "南昌",
+      "status": "active",
+      "osm_way_id": 49578706,
+      "osm_node_id": 2312776791,
+      "road_node": [
+        115.8783079,
+        28.6780629
+      ],
+      "road_source": "https://www.openstreetmap.org/way/49578706",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-019",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】南昌·车辆故障·抚河北路",
+        "description": "【演示数据，非真实事件】江西省南昌，抚河北路。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/49578706、node/2312776791。",
+        "longitude": 115.8783079,
+        "latitude": 28.6780629,
+        "road_name": "南昌 · 抚河北路",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "山东省",
+      "city": "济南",
+      "status": "active",
+      "osm_way_id": 26398710,
+      "osm_node_id": 1996710876,
+      "road_node": [
+        117.0105118,
+        36.663786
+      ],
+      "road_source": "https://www.openstreetmap.org/way/26398710",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-020",
+        "event_type": "traffic_accident",
+        "title": "【演示】济南·交通事故·趵突泉北路",
+        "description": "【演示数据，非真实事件】山东省济南，趵突泉北路。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/26398710、node/1996710876。",
+        "longitude": 117.0105118,
+        "latitude": 36.663786,
+        "road_name": "济南 · 趵突泉北路",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "河南省",
+      "city": "郑州",
+      "status": "active",
+      "osm_way_id": 724644668,
+      "osm_node_id": 7259783808,
+      "road_node": [
+        113.6437105,
+        34.7552089
+      ],
+      "road_source": "https://www.openstreetmap.org/way/724644668",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-021",
+        "event_type": "road_maintenance",
+        "title": "【演示】郑州·道路养护·解放路立交桥",
+        "description": "【演示数据，非真实事件】河南省郑州，解放路立交桥。模拟道路路面养护与清扫作业，作业区域临时占道；展示养护事件分类。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/724644668、node/7259783808。",
+        "longitude": 113.6437105,
+        "latitude": 34.7552089,
+        "road_name": "郑州 · 解放路立交桥",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "湖北省",
+      "city": "武汉",
+      "status": "active",
+      "osm_way_id": 28873638,
+      "osm_node_id": 1926866316,
+      "road_node": [
+        114.2849745,
+        30.6000974
+      ],
+      "road_source": "https://www.openstreetmap.org/way/28873638",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-022",
+        "event_type": "facility_repair",
+        "title": "【演示】武汉·设施抢修·香港路",
+        "description": "【演示数据，非真实事件】湖北省武汉，香港路。模拟道路附属设施检修，维护人员在路侧作业；展示抢修位置与风险提示。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/28873638、node/1926866316。",
+        "longitude": 114.2849745,
+        "latitude": 30.6000974,
+        "road_name": "武汉 · 香港路",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "湖南省",
+      "city": "长沙",
+      "status": "active",
+      "osm_way_id": 59098811,
+      "osm_node_id": 7345787214,
+      "road_node": [
+        112.9583739,
+        28.2294604
+      ],
+      "road_source": "https://www.openstreetmap.org/way/59098811",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-023",
+        "event_type": "temporary_construction",
+        "title": "【演示】长沙·临时施工·潇湘北路",
+        "description": "【演示数据，非真实事件】湖南省长沙，潇湘北路。模拟道路临时施工，现场设置围挡和警示设施；展示施工事件处置流程。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/59098811、node/7345787214。",
+        "longitude": 112.9583739,
+        "latitude": 28.2294604,
+        "road_name": "长沙 · 潇湘北路",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "广东省",
+      "city": "广州",
+      "status": "active",
+      "osm_way_id": 51424324,
+      "osm_node_id": 4480889167,
+      "road_node": [
+        113.2687133,
+        23.1424839
+      ],
+      "road_source": "https://www.openstreetmap.org/way/51424324",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-024",
+        "event_type": "other",
+        "title": "【演示】广州·其他事件·环市中路",
+        "description": "【演示数据，非真实事件】广东省广州，环市中路。模拟道路散落物清理，现场风险信息待复核；展示其他类别事件。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/51424324、node/4480889167。",
+        "longitude": 113.2687133,
+        "latitude": 23.1424839,
+        "road_name": "广州 · 环市中路",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "广东省",
+      "city": "广州",
+      "status": "active",
+      "osm_way_id": 49177412,
+      "osm_node_id": 623846355,
+      "road_node": [
+        113.240184,
+        23.0783847
+      ],
+      "road_source": "https://www.openstreetmap.org/way/49177412",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-025",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】广州·车辆故障·鹤洞大桥",
+        "description": "【演示数据，非真实事件】广东省广州，鹤洞大桥。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/49177412、node/623846355。",
+        "longitude": 113.240184,
+        "latitude": 23.0783847,
+        "road_name": "广州 · 鹤洞大桥",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "广西壮族自治区",
+      "city": "南宁",
+      "status": "active",
+      "osm_way_id": 388989321,
+      "osm_node_id": 7559937134,
+      "road_node": [
+        108.3747686,
+        22.8288254
+      ],
+      "road_source": "https://www.openstreetmap.org/way/388989321",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-026",
+        "event_type": "traffic_accident",
+        "title": "【演示】南宁·交通事故·厢竹大道",
+        "description": "【演示数据，非真实事件】广西壮族自治区南宁，厢竹大道。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/388989321、node/7559937134。",
+        "longitude": 108.3747686,
+        "latitude": 22.8288254,
+        "road_name": "南宁 · 厢竹大道",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "海南省",
+      "city": "海口",
+      "status": "active",
+      "osm_way_id": 118909018,
+      "osm_node_id": 2249482403,
+      "road_node": [
+        110.3466757,
+        20.0340764
+      ],
+      "road_source": "https://www.openstreetmap.org/way/118909018",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-027",
+        "event_type": "road_maintenance",
+        "title": "【演示】海口·道路养护·海府路",
+        "description": "【演示数据，非真实事件】海南省海口，海府路。模拟道路路面养护与清扫作业，作业区域临时占道；展示养护事件分类。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/118909018、node/2249482403。",
+        "longitude": 110.3466757,
+        "latitude": 20.0340764,
+        "road_name": "海口 · 海府路",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "重庆市",
+      "city": "重庆",
+      "status": "active",
+      "osm_way_id": 59146737,
+      "osm_node_id": 12733385659,
+      "road_node": [
+        106.5656922,
+        29.5514594
+      ],
+      "road_source": "https://www.openstreetmap.org/way/59146737",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-028",
+        "event_type": "facility_repair",
+        "title": "【演示】重庆·设施抢修·长江滨江路",
+        "description": "【演示数据，非真实事件】重庆市重庆，长江滨江路。模拟道路附属设施检修，维护人员在路侧作业；展示抢修位置与风险提示。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/59146737、node/12733385659。",
+        "longitude": 106.5656922,
+        "latitude": 29.5514594,
+        "road_name": "重庆 · 长江滨江路",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "重庆市",
+      "city": "重庆",
+      "status": "active",
+      "osm_way_id": 42502206,
+      "osm_node_id": 530749161,
+      "road_node": [
+        106.5155783,
+        29.6031576
+      ],
+      "road_source": "https://www.openstreetmap.org/way/42502206",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-029",
+        "event_type": "temporary_construction",
+        "title": "【演示】重庆·临时施工·红锦大道",
+        "description": "【演示数据，非真实事件】重庆市重庆，红锦大道。模拟道路临时施工，现场设置围挡和警示设施；展示施工事件处置流程。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/42502206、node/530749161。",
+        "longitude": 106.5155783,
+        "latitude": 29.6031576,
+        "road_name": "重庆 · 红锦大道",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "四川省",
+      "city": "成都",
+      "status": "active",
+      "osm_way_id": 37635695,
+      "osm_node_id": 6055846863,
+      "road_node": [
+        104.0630791,
+        30.6859547
+      ],
+      "road_source": "https://www.openstreetmap.org/way/37635695",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-030",
+        "event_type": "other",
+        "title": "【演示】成都·其他事件·五丁路",
+        "description": "【演示数据，非真实事件】四川省成都，五丁路。模拟道路散落物清理，现场风险信息待复核；展示其他类别事件。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/37635695、node/6055846863。",
+        "longitude": 104.0630791,
+        "latitude": 30.6859547,
+        "road_name": "成都 · 五丁路",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "四川省",
+      "city": "成都",
+      "status": "active",
+      "osm_way_id": 37130745,
+      "osm_node_id": 337539180,
+      "road_node": [
+        104.0300841,
+        30.626979
+      ],
+      "road_source": "https://www.openstreetmap.org/way/37130745",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-031",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】成都·车辆故障·长益路",
+        "description": "【演示数据，非真实事件】四川省成都，长益路。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/37130745、node/337539180。",
+        "longitude": 104.0300841,
+        "latitude": 30.626979,
+        "road_name": "成都 · 长益路",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "贵州省",
+      "city": "贵阳",
+      "status": "active",
+      "osm_way_id": 98870828,
+      "osm_node_id": 804825940,
+      "road_node": [
+        106.7153051,
+        26.5645146
+      ],
+      "road_source": "https://www.openstreetmap.org/way/98870828",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-032",
+        "event_type": "traffic_accident",
+        "title": "【演示】贵阳·交通事故·新华路",
+        "description": "【演示数据，非真实事件】贵州省贵阳，新华路。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/98870828、node/804825940。",
+        "longitude": 106.7153051,
+        "latitude": 26.5645146,
+        "road_name": "贵阳 · 新华路",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "云南省",
+      "city": "昆明",
+      "status": "active",
+      "osm_way_id": 37277622,
+      "osm_node_id": 422579915,
+      "road_node": [
+        102.7134025,
+        25.0558775
+      ],
+      "road_source": "https://www.openstreetmap.org/way/37277622",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-033",
+        "event_type": "road_maintenance",
+        "title": "【演示】昆明·道路养护·圆通东路",
+        "description": "【演示数据，非真实事件】云南省昆明，圆通东路。模拟道路路面养护与清扫作业，作业区域临时占道；展示养护事件分类。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/37277622、node/422579915。",
+        "longitude": 102.7134025,
+        "latitude": 25.0558775,
+        "road_name": "昆明 · 圆通东路",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "西藏自治区",
+      "city": "拉萨",
+      "status": "active",
+      "osm_way_id": 4839372,
+      "osm_node_id": 12831622262,
+      "road_node": [
+        91.1485625,
+        29.6491775
+      ],
+      "road_source": "https://www.openstreetmap.org/way/4839372",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-034",
+        "event_type": "facility_repair",
+        "title": "【演示】拉萨·设施抢修·江苏路",
+        "description": "【演示数据，非真实事件】西藏自治区拉萨，江苏路。模拟道路附属设施检修，维护人员在路侧作业；展示抢修位置与风险提示。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/4839372、node/12831622262。",
+        "longitude": 91.1485625,
+        "latitude": 29.6491775,
+        "road_name": "拉萨 · 江苏路",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "陕西省",
+      "city": "西安",
+      "status": "active",
+      "osm_way_id": 93483877,
+      "osm_node_id": 13259906615,
+      "road_node": [
+        108.933688,
+        34.3553449
+      ],
+      "road_source": "https://www.openstreetmap.org/way/93483877",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-035",
+        "event_type": "temporary_construction",
+        "title": "【演示】西安·临时施工·文景路",
+        "description": "【演示数据，非真实事件】陕西省西安，文景路。模拟道路临时施工，现场设置围挡和警示设施；展示施工事件处置流程。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/93483877、node/13259906615。",
+        "longitude": 108.933688,
+        "latitude": 34.3553449,
+        "road_name": "西安 · 文景路",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "甘肃省",
+      "city": "兰州",
+      "status": "active",
+      "osm_way_id": 151854593,
+      "osm_node_id": 11977836394,
+      "road_node": [
+        103.8103445,
+        36.0631396
+      ],
+      "road_source": "https://www.openstreetmap.org/way/151854593",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-036",
+        "event_type": "other",
+        "title": "【演示】兰州·其他事件·南滨河东路",
+        "description": "【演示数据，非真实事件】甘肃省兰州，南滨河东路。模拟道路散落物清理，现场风险信息待复核；展示其他类别事件。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/151854593、node/11977836394。",
+        "longitude": 103.8103445,
+        "latitude": 36.0631396,
+        "road_name": "兰州 · 南滨河东路",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "青海省",
+      "city": "西宁",
+      "status": "pending",
+      "osm_way_id": 184212171,
+      "osm_node_id": 1946687878,
+      "road_node": [
+        101.7615525,
+        36.626545
+      ],
+      "road_source": "https://www.openstreetmap.org/way/184212171",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-037",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】西宁·车辆故障·西关大街",
+        "description": "【演示数据，非真实事件】青海省西宁，西关大街。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/184212171、node/1946687878。",
+        "longitude": 101.7615525,
+        "latitude": 36.626545,
+        "road_name": "西宁 · 西关大街",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "宁夏回族自治区",
+      "city": "银川",
+      "status": "pending",
+      "osm_way_id": 137551692,
+      "osm_node_id": 8404606613,
+      "road_node": [
+        106.2123421,
+        38.4983
+      ],
+      "road_source": "https://www.openstreetmap.org/way/137551692",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-038",
+        "event_type": "traffic_accident",
+        "title": "【演示】银川·交通事故·亲水北大街",
+        "description": "【演示数据，非真实事件】宁夏回族自治区银川，亲水北大街。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/137551692、node/8404606613。",
+        "longitude": 106.2123421,
+        "latitude": 38.4983,
+        "road_name": "银川 · 亲水北大街",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐",
+      "status": "pending",
+      "osm_way_id": 28610597,
+      "osm_node_id": 436235656,
+      "road_node": [
+        87.6060569,
+        43.8127137
+      ],
+      "road_source": "https://www.openstreetmap.org/way/28610597",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-039",
+        "event_type": "road_maintenance",
+        "title": "【演示】乌鲁木齐·道路养护·新兴街",
+        "description": "【演示数据，非真实事件】新疆维吾尔自治区乌鲁木齐，新兴街。模拟道路路面养护与清扫作业，作业区域临时占道；展示养护事件分类。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/28610597、node/436235656。",
+        "longitude": 87.6060569,
+        "latitude": 43.8127137,
+        "road_name": "乌鲁木齐 · 新兴街",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "山东省",
+      "city": "青岛",
+      "status": "pending",
+      "osm_way_id": 132160652,
+      "osm_node_id": 1289588189,
+      "road_node": [
+        120.3956918,
+        36.0800741
+      ],
+      "road_source": "https://www.openstreetmap.org/way/132160652",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-040",
+        "event_type": "facility_repair",
+        "title": "【演示】青岛·设施抢修·胶宁高架路",
+        "description": "【演示数据，非真实事件】山东省青岛，胶宁高架路。模拟道路附属设施检修，维护人员在路侧作业；展示抢修位置与风险提示。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/132160652、node/1289588189。",
+        "longitude": 120.3956918,
+        "latitude": 36.0800741,
+        "road_name": "青岛 · 胶宁高架路",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "辽宁省",
+      "city": "大连",
+      "status": "pending",
+      "osm_way_id": 48361204,
+      "osm_node_id": 12484652983,
+      "road_node": [
+        121.6299024,
+        38.9246554
+      ],
+      "road_source": "https://www.openstreetmap.org/way/48361204",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-041",
+        "event_type": "temporary_construction",
+        "title": "【演示】大连·临时施工·胜利街",
+        "description": "【演示数据，非真实事件】辽宁省大连，胜利街。模拟道路临时施工，现场设置围挡和警示设施；展示施工事件处置流程。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/48361204、node/12484652983。",
+        "longitude": 121.6299024,
+        "latitude": 38.9246554,
+        "road_name": "大连 · 胜利街",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "福建省",
+      "city": "厦门",
+      "status": "pending",
+      "osm_way_id": 127162423,
+      "osm_node_id": 1408154807,
+      "road_node": [
+        118.0835817,
+        24.4648094
+      ],
+      "road_source": "https://www.openstreetmap.org/way/127162423",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-042",
+        "event_type": "other",
+        "title": "【演示】厦门·其他事件·厦禾路",
+        "description": "【演示数据，非真实事件】福建省厦门，厦禾路。模拟道路散落物清理，现场风险信息待复核；展示其他类别事件。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/127162423、node/1408154807。",
+        "longitude": 118.0835817,
+        "latitude": 24.4648094,
+        "road_name": "厦门 · 厦禾路",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "广东省",
+      "city": "深圳",
+      "status": "pending",
+      "osm_way_id": 34360500,
+      "osm_node_id": 2889056086,
+      "road_node": [
+        114.0674315,
+        22.5546583
+      ],
+      "road_source": "https://www.openstreetmap.org/way/34360500",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-043",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】深圳·车辆故障·莲心路",
+        "description": "【演示数据，非真实事件】广东省深圳，莲心路。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/34360500、node/2889056086。",
+        "longitude": 114.0674315,
+        "latitude": 22.5546583,
+        "road_name": "深圳 · 莲心路",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "浙江省",
+      "city": "宁波",
+      "status": "pending",
+      "osm_way_id": 36846079,
+      "osm_node_id": 428315202,
+      "road_node": [
+        121.5679315,
+        29.865708
+      ],
+      "road_source": "https://www.openstreetmap.org/way/36846079",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-044",
+        "event_type": "traffic_accident",
+        "title": "【演示】宁波·交通事故·百丈东路",
+        "description": "【演示数据，非真实事件】浙江省宁波，百丈东路。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/36846079、node/428315202。",
+        "longitude": 121.5679315,
+        "latitude": 29.865708,
+        "road_name": "宁波 · 百丈东路",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "江苏省",
+      "city": "苏州",
+      "status": "pending",
+      "osm_way_id": 24533316,
+      "osm_node_id": 4746281191,
+      "road_node": [
+        120.5789017,
+        31.2873166
+      ],
+      "road_source": "https://www.openstreetmap.org/way/24533316",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-045",
+        "event_type": "road_maintenance",
+        "title": "【演示】苏州·道路养护·西环路",
+        "description": "【演示数据，非真实事件】江苏省苏州，西环路。模拟道路路面养护与清扫作业，作业区域临时占道；展示养护事件分类。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/24533316、node/4746281191。",
+        "longitude": 120.5789017,
+        "latitude": 31.2873166,
+        "road_name": "苏州 · 西环路",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "广西壮族自治区",
+      "city": "桂林",
+      "status": "pending",
+      "osm_way_id": 221882722,
+      "osm_node_id": 2642095396,
+      "road_node": [
+        110.3039678,
+        25.2801302
+      ],
+      "road_source": "https://www.openstreetmap.org/way/221882722",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-046",
+        "event_type": "facility_repair",
+        "title": "【演示】桂林·设施抢修·栖霞路",
+        "description": "【演示数据，非真实事件】广西壮族自治区桂林，栖霞路。模拟道路附属设施检修，维护人员在路侧作业；展示抢修位置与风险提示。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/221882722、node/2642095396。",
+        "longitude": 110.3039678,
+        "latitude": 25.2801302,
+        "road_name": "桂林 · 栖霞路",
+        "severity": "high",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "海南省",
+      "city": "三亚",
+      "status": "closing",
+      "osm_way_id": 89355750,
+      "osm_node_id": 2008247994,
+      "road_node": [
+        109.4982315,
+        18.261595
+      ],
+      "road_source": "https://www.openstreetmap.org/way/89355750",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-047",
+        "event_type": "temporary_construction",
+        "title": "【演示】三亚·临时施工·吉祥街",
+        "description": "【演示数据，非真实事件】海南省三亚，吉祥街。模拟道路临时施工，现场设置围挡和警示设施；展示施工事件处置流程。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/89355750、node/2008247994。",
+        "longitude": 109.4982315,
+        "latitude": 18.261595,
+        "road_name": "三亚 · 吉祥街",
+        "severity": "critical",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "新疆维吾尔自治区",
+      "city": "喀什",
+      "status": "closing",
+      "osm_way_id": 102528588,
+      "osm_node_id": 1184118943,
+      "road_node": [
+        76.0056332,
+        39.4592117
+      ],
+      "road_source": "https://www.openstreetmap.org/way/102528588",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-048",
+        "event_type": "other",
+        "title": "【演示】喀什·其他事件·慕士塔格西路",
+        "description": "【演示数据，非真实事件】新疆维吾尔自治区喀什，慕士塔格西路。模拟道路散落物清理，现场风险信息待复核；展示其他类别事件。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/102528588、node/1184118943。",
+        "longitude": 76.0056332,
+        "latitude": 39.4592117,
+        "road_name": "喀什 · 慕士塔格西路",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "云南省",
+      "city": "大理",
+      "status": "closing",
+      "osm_way_id": 384817627,
+      "osm_node_id": 3179051421,
+      "road_node": [
+        100.2264329,
+        25.5840976
+      ],
+      "road_source": "https://www.openstreetmap.org/way/384817627",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-049",
+        "event_type": "vehicle_breakdown",
+        "title": "【演示】大理·车辆故障·泰安路",
+        "description": "【演示数据，非真实事件】云南省大理，泰安路。模拟车辆动力故障，车辆临时停靠，等待道路救援；展示故障警示与处置登记。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/384817627、node/3179051421。",
+        "longitude": 100.2264329,
+        "latitude": 25.5840976,
+        "road_name": "大理 · 泰安路",
+        "severity": "low",
+        "source": "demo-nationwide-v1"
+      }
+    },
+    {
+      "province": "甘肃省",
+      "city": "敦煌",
+      "status": "closing",
+      "osm_way_id": 27888622,
+      "osm_node_id": 7604283483,
+      "road_node": [
+        94.6631625,
+        40.1237556
+      ],
+      "road_source": "https://www.openstreetmap.org/way/27888622",
+      "request": {
+        "event_code": "DEMO-NATIONWIDE-V1-050",
+        "event_type": "traffic_accident",
+        "title": "【演示】敦煌·交通事故·鸣山路",
+        "description": "【演示数据，非真实事件】甘肃省敦煌，鸣山路。模拟两车轻微碰撞，现场设置警示并等待处置；展示事故定位与后续核验。本记录仅用于系统地图和事件流程展示，不代表现实道路发生了上述情况。道路位置来自OpenStreetMap（WGS84），OSM way/27888622、node/7604283483。",
+        "longitude": 94.6631625,
+        "latitude": 40.1237556,
+        "road_name": "敦煌 · 鸣山路",
+        "severity": "medium",
+        "source": "demo-nationwide-v1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "key": "java-compatibility-vector-key-0123456789",
+  "password": "联调兼容-Pass123",
+  "password_hash": "scrypt$32768$8$3$AAECAwQFBgcICQoLDA0ODw==$R_DLO1dQjlM-L6gFppeyCcD4K0lw2JgX6rjjiNPUAL4=",
+  "binding_ciphertext": "gAAAAABrGpRAh8gVbG9bt1b58uzstKtySLnjAlZyWcF3P6XOJAAJn9CNdx9JUrFQZdZFbNYRotEamoamgtTDPXX6bObdpW925zNRVlleX266hVjAaersYZI8bQKgsbgzrP6IA-dlyCWm",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5MzAyIiwiaXNzIjoicmlzay1pbmNpZGVudC1wbGF0Zm9ybSIsImF1ZCI6InJpc2stcGxhdGZvcm06d2ViIiwiaWF0IjoxNzk2OTA0MDAwLCJleHAiOjE3OTY5MDc2MDAsInRva2VuX3R5cGUiOiJ3ZWJfYWNjZXNzIiwiY2xpZW50X3R5cGUiOiJhcHAiLCJqdGkiOiJmaXhlZC12ZWN0b3IiLCJhcHBfc2Vzc2lvbiI6InNlc3Npb24tMTIzIn0.d0y-TTQDw7Lq97w0hLYUkdQLWFEkEcntyFm8V9-XIRU",
+  "claims": {
+    "sub": "9302",
+    "iss": "risk-incident-platform",
+    "aud": "risk-platform:web",
+    "iat": 1796904000,
+    "exp": 1796907600,
+    "token_type": "web_access",
+    "client_type": "app",
+    "jti": "fixed-vector",
+    "app_session": "session-123"
+  }
+}

@@ -1,0 +1,6 @@
+name: riskdb
+channels:
+  - conda-forge
+dependencies:
+  - postgresql=18
+  - postgis=3.6

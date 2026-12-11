@@ -1,0 +1,52 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.agents/
+.codex/
+# Local authentication examples (contain passwords or bearer tokens)
+/login.json
+/login-response.json
+/web-header.txt
+/device-credential.json
+/device-header.txt
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+coverage.json
+junit.xml
+htmlcov/
+test-results/
+playwright-report/
+
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local tooling
+.tools/
+target/
+.runtime/
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+
+# Database backups contain private records and credential hashes
+backups/
+*.dump
+*.backup

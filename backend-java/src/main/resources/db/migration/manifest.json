@@ -1,0 +1,1450 @@
+{
+  "migrations": [
+    {
+      "version": "0001_core_tables",
+      "resource": "0001_core_tables.sql",
+      "sha256": "312de320ec66411fd9bb9e9bf31aef29ae97f58f3e4b8df8c1e28cc38df7ef72"
+    },
+    {
+      "version": "0002_device_credentials",
+      "resource": "0002_device_credentials.sql",
+      "sha256": "642f21240185c47fb66402451dff76c7cb40fc4e9a682984e97aec1a0028f8b1"
+    },
+    {
+      "version": "0003_triangle_tasks",
+      "resource": "0003_triangle_tasks.sql",
+      "sha256": "dfa90154e5b04de417612f5ce2cff3fe870a17408566adda13356b0ea777237c"
+    },
+    {
+      "version": "0004_triangle_revision",
+      "resource": "0004_triangle_revision.sql",
+      "sha256": "1e59ddb9c0c63e61d60eee618ad49ebc2bc2cb64fbb77f16d398615461991b42"
+    },
+    {
+      "version": "0005_cone_manual_follow",
+      "resource": "0005_cone_manual_follow.sql",
+      "sha256": "a8f30e33bd3612120791a750f912079ca50dd5c6410020ab6a3cc6c711aca2a1"
+    },
+    {
+      "version": "0006_history_alarms",
+      "resource": "0006_history_alarms.sql",
+      "sha256": "3fd3456adb524b3bb85f349579f794e7f51ceaf9886dd4a45080370aae60c8ee"
+    },
+    {
+      "version": "0007_device_bindings",
+      "resource": "0007_device_bindings.sql",
+      "sha256": "2b79fa79983103d0c07fdcada44d963eb833eb2032fd7ed2e78df7e34bbb6a87"
+    },
+    {
+      "version": "0008_business_gateway",
+      "resource": "0008_business_gateway.sql",
+      "sha256": "2b4dba215b1133755c3c0924b6b7dcc4a69fcf7d0f17f9835aa0caf660a5498a"
+    },
+    {
+      "version": "0009_account_types",
+      "resource": "0009_account_types.sql",
+      "sha256": "e08de72f2b1062a11f0321e433ad739802eedaf7d192cae8e9042509133e7ee1"
+    },
+    {
+      "version": "0010_app_warning_records",
+      "resource": "0010_app_warning_records.sql",
+      "sha256": "720f2d53119ab4912e81986fb933aaab433034cae4784f84fd4b3974fe9bcb35"
+    },
+    {
+      "version": "0011_cooperation",
+      "resource": "0011_cooperation.sql",
+      "sha256": "1d814c11bd176b26810238ecb16a9d8526d74862882d356d2462396d2a049fba"
+    },
+    {
+      "version": "0012_binding_secret",
+      "resource": "0012_binding_secret.sql",
+      "sha256": "84e9679f571232480eeb710082d3470f979de00416c1df525e29fac318552b2f"
+    }
+  ],
+  "tables": {
+    "alarms": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "alarm_code": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "alarm_type": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "severity": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "event_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "cone_operation_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "triangle_task_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "revision": {
+          "type": "int8",
+          "nullable": false
+        },
+        "title": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 200
+        },
+        "description": {
+          "type": "text",
+          "nullable": true
+        },
+        "details": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "observed_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "acknowledged_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "resolved_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "closed_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "condition_key": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "condition_active": {
+          "type": "bool",
+          "nullable": true
+        },
+        "condition_observed_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_alarms_one_task_domain",
+        "ck_alarms_revision_positive",
+        "ck_alarms_severity_values",
+        "ck_alarms_state_values",
+        "ck_alarms_type_values",
+        "fk_alarms_cone_operation_id_cone_operations",
+        "fk_alarms_device_id_devices",
+        "fk_alarms_event_id_events",
+        "fk_alarms_triangle_task_id_triangle_tasks",
+        "pk_alarms",
+        "uq_alarms_alarm_code"
+      ],
+      "indexes": [
+        "ix_alarms_device_created",
+        "ix_alarms_event_created",
+        "ix_alarms_status_created",
+        "uq_alarms_active_condition"
+      ]
+    },
+    "app_records": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "external_id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 128
+        },
+        "user_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "event_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "media_id": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 32
+        },
+        "kind": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "payload": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "fingerprint": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_app_records_kind_values",
+        "fk_app_records_device_id_devices",
+        "fk_app_records_event_id_events",
+        "fk_app_records_media_id_gateway_media",
+        "fk_app_records_user_id_users",
+        "pk_app_records",
+        "uq_app_records_owner_kind_external"
+      ],
+      "indexes": [
+        "ix_app_records_user_created"
+      ]
+    },
+    "app_sessions": {
+      "columns": {
+        "id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "user_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "refresh_hash": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "revoked": {
+          "type": "bool",
+          "nullable": false
+        },
+        "expires_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "fk_app_sessions_user_id_users",
+        "pk_app_sessions",
+        "uq_app_sessions_refresh_hash"
+      ],
+      "indexes": [
+        "ix_app_sessions_user_id"
+      ]
+    },
+    "cone_operation_devices": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "operation_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "operation_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "master_device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "role": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 8
+        },
+        "sequence_no": {
+          "type": "int8",
+          "nullable": false
+        },
+        "follow_spacing_m": {
+          "type": "float8",
+          "nullable": true
+        },
+        "device_operation_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "revision": {
+          "type": "int8",
+          "nullable": false
+        },
+        "parked_position": {
+          "type": "geometry",
+          "nullable": true,
+          "srid": 4326,
+          "geometry_type": "POINT"
+        },
+        "parked_recorded_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "parked_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "rejoined_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "returned_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "report_recorded_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "report_received_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "communication_quality": {
+          "type": "float8",
+          "nullable": true
+        },
+        "position_accuracy": {
+          "type": "float8",
+          "nullable": true
+        },
+        "state_before_exception": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "failure_reason": {
+          "type": "text",
+          "nullable": true
+        },
+        "last_report_fingerprint": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 64
+        },
+        "control_mode": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "control_link_status": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "follow_link_status": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "actual_follow_spacing_m": {
+          "type": "float8",
+          "nullable": true
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_cone_operation_devices_accuracy_range",
+        "ck_cone_operation_devices_control_link_values",
+        "ck_cone_operation_devices_control_mode_values",
+        "ck_cone_operation_devices_follow_link_values",
+        "ck_cone_operation_devices_measured_spacing_range",
+        "ck_cone_operation_devices_member_state_values",
+        "ck_cone_operation_devices_park_coordinates",
+        "ck_cone_operation_devices_quality_range",
+        "ck_cone_operation_devices_revision_positive",
+        "ck_cone_operation_devices_role_sequence",
+        "ck_cone_operation_devices_spacing_range",
+        "fk_cone_operation_devices_device_id_devices",
+        "fk_cone_operation_devices_operation_id_cone_operations",
+        "pk_cone_operation_devices",
+        "uq_cone_members_operation_device",
+        "uq_cone_members_operation_sequence"
+      ],
+      "indexes": [
+        "ix_cone_members_parked_position",
+        "uq_cone_members_active_device"
+      ]
+    },
+    "cone_operation_history": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "operation_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "actor_type": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 8
+        },
+        "actor_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "action": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "old_status": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "new_status": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "confirmation_id": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 64
+        },
+        "details": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_cone_operation_history_actor_values",
+        "fk_cone_operation_history_device_id_devices",
+        "fk_cone_operation_history_operation_id_cone_operations",
+        "pk_cone_operation_history",
+        "uq_cone_history_confirmation"
+      ],
+      "indexes": [
+        "ix_cone_history_operation_created"
+      ]
+    },
+    "cone_operations": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "operation_code": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "name": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 128
+        },
+        "event_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "master_device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "operation_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "revision": {
+          "type": "int8",
+          "nullable": false
+        },
+        "default_follow_spacing_m": {
+          "type": "float8",
+          "nullable": false
+        },
+        "speed_limit_mps": {
+          "type": "float8",
+          "nullable": false
+        },
+        "actual_geometry": {
+          "type": "geometry",
+          "nullable": true,
+          "srid": 4326,
+          "geometry_type": "GEOMETRY"
+        },
+        "geometry_recorded_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "layout_label": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "paused_from": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "failure_reason": {
+          "type": "text",
+          "nullable": true
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "started_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "active_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "returning_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "completed_at": {
+          "type": "timestamptz",
+          "nullable": true
+        }
+      },
+      "constraints": [
+        "ck_cone_operations_actual_valid",
+        "ck_cone_operations_layout_values",
+        "ck_cone_operations_revision_positive",
+        "ck_cone_operations_spacing_range",
+        "ck_cone_operations_speed_range",
+        "ck_cone_operations_state_values",
+        "fk_cone_operations_event_id_events",
+        "fk_cone_operations_master_device_id_devices",
+        "pk_cone_operations",
+        "uq_cone_operations_operation_code",
+        "uq_cone_operations_reservation_key"
+      ],
+      "indexes": [
+        "ix_cone_operations_actual_geometry",
+        "ix_cone_operations_event_created",
+        "uq_cone_operations_active_master"
+      ]
+    },
+    "cooperation_plans": {
+      "columns": {
+        "id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 40
+        },
+        "user_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "gateway_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "request_id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 128
+        },
+        "fingerprint": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "state": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "data": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "fk_cooperation_plans_gateway_id_devices",
+        "fk_cooperation_plans_user_id_users",
+        "pk_cooperation_plans",
+        "uq_cooperation_request"
+      ],
+      "indexes": [
+        "ix_cooperation_plans_user_id",
+        "uq_cooperation_gateway_active"
+      ]
+    },
+    "device_bindings": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "user_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "binding_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_device_bindings_status_values",
+        "fk_device_bindings_device_id_devices",
+        "fk_device_bindings_user_id_users",
+        "pk_device_bindings"
+      ],
+      "indexes": [
+        "ix_device_bindings_user_created",
+        "uq_device_bindings_active_device",
+        "uq_device_bindings_active_user"
+      ]
+    },
+    "device_positions": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "position": {
+          "type": "geometry",
+          "nullable": false,
+          "srid": 4326,
+          "geometry_type": "POINT"
+        },
+        "speed": {
+          "type": "float8",
+          "nullable": true
+        },
+        "heading": {
+          "type": "float8",
+          "nullable": true
+        },
+        "position_accuracy": {
+          "type": "float8",
+          "nullable": true
+        },
+        "recorded_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "received_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_device_positions_accuracy_range",
+        "ck_device_positions_coordinates_range",
+        "ck_device_positions_heading_range",
+        "ck_device_positions_speed_range",
+        "fk_device_positions_device_id_devices",
+        "pk_device_positions"
+      ],
+      "indexes": [
+        "ix_device_positions_device_id_recorded_at",
+        "ix_device_positions_position"
+      ]
+    },
+    "device_status": {
+      "columns": {
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "online_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "work_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "battery": {
+          "type": "float8",
+          "nullable": true
+        },
+        "position_accuracy": {
+          "type": "float8",
+          "nullable": true
+        },
+        "heading": {
+          "type": "float8",
+          "nullable": true
+        },
+        "speed": {
+          "type": "float8",
+          "nullable": true
+        },
+        "health_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "warning_state": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "current_position": {
+          "type": "geometry",
+          "nullable": true,
+          "srid": 4326,
+          "geometry_type": "POINT"
+        },
+        "position_recorded_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "last_heartbeat_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_device_status_accuracy_range",
+        "ck_device_status_battery_range",
+        "ck_device_status_heading_range",
+        "ck_device_status_online_status_values",
+        "ck_device_status_speed_range",
+        "fk_device_status_device_id_devices",
+        "pk_device_status"
+      ],
+      "indexes": [
+        "ix_device_status_current_position"
+      ]
+    },
+    "devices": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "device_code": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "name": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 128
+        },
+        "device_type": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "enabled": {
+          "type": "bool",
+          "nullable": false
+        },
+        "device_token_hash": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 64
+        },
+        "binding_code_hash": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 255
+        },
+        "binding_code_ciphertext": {
+          "type": "text",
+          "nullable": true
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_devices_device_type_values",
+        "pk_devices",
+        "uq_devices_device_code"
+      ],
+      "indexes": []
+    },
+    "event_history": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "event_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "action": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "old_status": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "new_status": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "description": {
+          "type": "text",
+          "nullable": true
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_event_history_new_status_values",
+        "ck_event_history_old_status_values",
+        "fk_event_history_event_id_events",
+        "pk_event_history"
+      ],
+      "indexes": [
+        "ix_event_history_event_id_created_at"
+      ]
+    },
+    "events": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "event_code": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "event_type": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "event_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "title": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 200
+        },
+        "description": {
+          "type": "text",
+          "nullable": true
+        },
+        "location": {
+          "type": "geometry",
+          "nullable": false,
+          "srid": 4326,
+          "geometry_type": "POINT"
+        },
+        "geometry": {
+          "type": "geometry",
+          "nullable": true,
+          "srid": 4326,
+          "geometry_type": "GEOMETRY"
+        },
+        "road_name": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 200
+        },
+        "road_direction": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 64
+        },
+        "lane": {
+          "type": "int8",
+          "nullable": true
+        },
+        "severity": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "confidence": {
+          "type": "float8",
+          "nullable": true
+        },
+        "source": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "expire_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "closed_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_events_confidence_range",
+        "ck_events_coordinates_range",
+        "ck_events_event_status_values",
+        "ck_events_event_type_values",
+        "ck_events_lane_range",
+        "ck_events_severity_values",
+        "pk_events",
+        "uq_events_event_code"
+      ],
+      "indexes": [
+        "ix_events_event_status_created_at",
+        "ix_events_geometry",
+        "ix_events_location"
+      ]
+    },
+    "gateway_commands": {
+      "columns": {
+        "id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "user_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "boot_id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "seq": {
+          "type": "int8",
+          "nullable": false
+        },
+        "action": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "payload": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "receipts": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "expires_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_gateway_commands_status_values",
+        "fk_gateway_commands_device_id_devices",
+        "fk_gateway_commands_user_id_users",
+        "pk_gateway_commands"
+      ],
+      "indexes": [
+        "ix_gateway_commands_device_created"
+      ]
+    },
+    "gateway_devices": {
+      "columns": {
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "server_session": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "boot_id": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 16
+        },
+        "retired_boots": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "request_seq": {
+          "type": "int8",
+          "nullable": false
+        },
+        "command_seq": {
+          "type": "int8",
+          "nullable": false
+        },
+        "status": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "last_seen_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "control_clients": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "hold": {
+          "type": "jsonb",
+          "nullable": true
+        },
+        "video_enabled": {
+          "type": "bool",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "fk_gateway_devices_device_id_devices",
+        "pk_gateway_devices"
+      ],
+      "indexes": []
+    },
+    "gateway_media": {
+      "columns": {
+        "id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "sha256": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "content": {
+          "type": "bytea",
+          "nullable": false
+        },
+        "image_metadata": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "fk_gateway_media_device_id_devices",
+        "pk_gateway_media"
+      ],
+      "indexes": [
+        "ix_gateway_media_device_created"
+      ]
+    },
+    "gateway_uploads": {
+      "columns": {
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "kind": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "image_id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "boot_id": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "total_bytes": {
+          "type": "int4",
+          "nullable": false
+        },
+        "chunk_count": {
+          "type": "int4",
+          "nullable": false
+        },
+        "chunk_size": {
+          "type": "int4",
+          "nullable": false
+        },
+        "sha256": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "image_metadata": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "content": {
+          "type": "bytea",
+          "nullable": false
+        },
+        "updated_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "fk_gateway_uploads_device_id_devices",
+        "pk_gateway_uploads"
+      ],
+      "indexes": []
+    },
+    "operation_logs": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "actor_type": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 8
+        },
+        "actor_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "action": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "resource_type": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "resource_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "event_id": {
+          "type": "int8",
+          "nullable": true
+        },
+        "result": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "description": {
+          "type": "text",
+          "nullable": true
+        },
+        "details": {
+          "type": "jsonb",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "idempotency_key": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 64
+        },
+        "payload_fingerprint": {
+          "type": "varchar",
+          "nullable": true,
+          "max_length": 64
+        }
+      },
+      "constraints": [
+        "ck_operation_logs_actor_values",
+        "ck_operation_logs_result_values",
+        "fk_operation_logs_event_id_events",
+        "pk_operation_logs",
+        "uq_operation_logs_idempotency_key"
+      ],
+      "indexes": [
+        "ix_operation_logs_actor_created",
+        "ix_operation_logs_event_created",
+        "ix_operation_logs_resource_created"
+      ]
+    },
+    "triangle_tasks": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "task_code": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "device_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "event_id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "road_scene": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "traffic_direction": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 128
+        },
+        "target_distance_m": {
+          "type": "float8",
+          "nullable": false
+        },
+        "target_position": {
+          "type": "geometry",
+          "nullable": false,
+          "srid": 4326,
+          "geometry_type": "POINT"
+        },
+        "actual_position": {
+          "type": "geometry",
+          "nullable": true,
+          "srid": 4326,
+          "geometry_type": "POINT"
+        },
+        "revision": {
+          "type": "int8",
+          "nullable": false
+        },
+        "task_status": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 32
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        },
+        "started_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "deployed_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "return_requested_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "returned_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "completed_at": {
+          "type": "timestamptz",
+          "nullable": true
+        },
+        "failure_reason": {
+          "type": "text",
+          "nullable": true
+        }
+      },
+      "constraints": [
+        "ck_triangle_tasks_actual_coordinates_range",
+        "ck_triangle_tasks_distance_range",
+        "ck_triangle_tasks_revision_positive",
+        "ck_triangle_tasks_target_coordinates_range",
+        "ck_triangle_tasks_task_status_values",
+        "fk_triangle_tasks_device_id_devices",
+        "fk_triangle_tasks_event_id_events",
+        "pk_triangle_tasks",
+        "uq_triangle_tasks_task_code"
+      ],
+      "indexes": [
+        "ix_triangle_tasks_actual_position",
+        "ix_triangle_tasks_event_id_created_at",
+        "ix_triangle_tasks_target_position",
+        "uq_triangle_tasks_active_device"
+      ]
+    },
+    "users": {
+      "columns": {
+        "id": {
+          "type": "int8",
+          "nullable": false
+        },
+        "username": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 64
+        },
+        "password_hash": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 255
+        },
+        "role": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "account_type": {
+          "type": "varchar",
+          "nullable": false,
+          "max_length": 16
+        },
+        "enabled": {
+          "type": "bool",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "timestamptz",
+          "nullable": false
+        }
+      },
+      "constraints": [
+        "ck_users_account_type_values",
+        "ck_users_app_role",
+        "ck_users_role_values",
+        "pk_users",
+        "uq_users_username"
+      ],
+      "indexes": []
+    }
+  }
+}

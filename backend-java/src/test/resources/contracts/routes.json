@@ -1,0 +1,1080 @@
+[
+  {
+    "entry": "management",
+    "path": "/api/v1/device-statuses",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/auth/login",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices/{device_id}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices/{device_id}",
+    "methods": [
+      "PATCH"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices/{device_id}/token",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices/{device_id}/token",
+    "methods": [
+      "DELETE"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices/{device_id}/status",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-ingest/{device_code}/status",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-ingest/{device_code}/position",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices/{device_id}/positions",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}/history",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}",
+    "methods": [
+      "PATCH"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}/activate",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}/request-close",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}/close",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}/invalidate",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/ws/realtime",
+    "methods": [
+      "WEBSOCKET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/triangle-tasks",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/triangle-tasks",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/triangle-tasks/{task_id}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/triangle-tasks/{task_id}/start",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/triangle-tasks/{task_id}/request-return",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/triangle-tasks/{task_id}/abort",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-ingest/{device_code}/triangle-tasks/{task_id}/confirm",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-ingest/{device_code}/triangle-tasks",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/auth/setup",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/auth/setup",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/users",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/users",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}",
+    "methods": [
+      "PATCH"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/start-grouping",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/mark-ready",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/start",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/start-return",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/complete",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/abort",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/pause",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/resume",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/fail",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/devices",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/devices/{device_id}",
+    "methods": [
+      "DELETE"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/devices/{device_id}/park-confirmation",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/devices/{device_id}/rejoin-confirmation",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-ingest/{device_code}/cone-operation-status",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-ingest/{device_code}/cone-operations",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/master-track",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/cone-operations/{operation_id}/history",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/alarms",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/alarms/{alarm_id}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/alarms/{alarm_id}/acknowledge",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/alarms/{alarm_id}/resolve",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/alarms/{alarm_id}/close",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-ingest/{device_code}/alarms",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/operation-logs",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/triangle-tasks/{task_id}/history",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}/timeline",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-bindings",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-bindings",
+    "methods": [
+      "PUT"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/devices/register",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-ingest/{device_code}/identify",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-bindings/bind",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/my-device",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/device-bindings/{binding_id}",
+    "methods": [
+      "DELETE"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/port-debug",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/port-debug/start",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/port-debug/stop",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/port-debug/messages",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/port-debug/messages",
+    "methods": [
+      "DELETE"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/device/exchange",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/device/image",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/device/video-chunk",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/command",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/status",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/lighting/test",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/video/start",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/video/stop",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/video/session",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/snapshot/{image_id}.jpg",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/video/stream",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/cooperation/start",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/cooperation/control",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices/{code}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices/{code}/command",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices/{code}/cooperation/start",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices/{code}/cooperation/control",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices/{code}/lighting-test",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices/{code}/video/{action}",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices/{code}/video-session",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/devices/{code}/binding-code",
+    "methods": [
+      "PUT"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/media/{image_id}.jpg",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/records",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/gateway/overview",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}/evidence",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/api/v1/events/{event_id}/evidence/{record_id}.jpg",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "management",
+    "path": "/health",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/device/exchange",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/device/image",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/device/video-chunk",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/command",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/status",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/lighting/test",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/video/start",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/video/stop",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/video/session",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/snapshot/{image_id}.jpg",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/video/stream",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/cooperation/start",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/cooperation/control",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/auth/login",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/auth/refresh",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/auth/profile",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/auth/logout",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/devices",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/devices/bind",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/devices/{code}/bind",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/devices/{code}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/devices/{code}/bind",
+    "methods": [
+      "DELETE"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/devices/{code}",
+    "methods": [
+      "DELETE"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/device/status",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/device/position",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/device/command",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/tasks",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/tasks",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/tasks/{identifier}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/snapshots",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/snapshots",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/risks",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/warnings",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/warnings",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/app/version",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/feedback",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/media/{image_id}.jpg",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/device/video/snapshot.jpg",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/device/video/stream",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/device/video/{action}",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/device-sets",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/deployments",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/deployments",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/deployments/{identity}/record",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/deployments/{identity}",
+    "methods": [
+      "GET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/deployments/{identity}",
+    "methods": [
+      "DELETE"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/deployments/{identity}/{action}",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/api/v1/deployments/{identity}/manual/{action}",
+    "methods": [
+      "POST"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/ws/realtime",
+    "methods": [
+      "WEBSOCKET"
+    ]
+  },
+  {
+    "entry": "business",
+    "path": "/health",
+    "methods": [
+      "GET"
+    ]
+  }
+]

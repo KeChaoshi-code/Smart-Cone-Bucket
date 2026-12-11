@@ -1,0 +1,5 @@
+name: riskweb
+channels:
+  - conda-forge
+dependencies:
+  - nodejs>=24.12,<25
